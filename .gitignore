@@ -1,0 +1,57 @@
+# ===================== 环境变量 / 密钥 =====================
+.env
+.env.*
+!.env.example
+*.env
+
+# ===================== Python =====================
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# ===================== 前端 (webui/) =====================
+webui/node_modules/
+node_modules/
+webui/dist/
+webui/.vite/
+
+# ===================== 向量库 / 模型产物 =====================
+# 用户明确要求忽略的 chroma 向量库目录
+chroma_db/
+rag/knowledge_base/faiss_data/
+rag/knowledge_base/chroma_data/
+# 嵌入模型需自行下载，不入库
+models/
+*.bin
+*.faiss
+
+# ===================== 运行时数据 =====================
+logs/
+*.log
+upload/
+output/
+ppt/
+
+# ===================== IDE / 系统 =====================
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ===================== 临时 / 内部文档 =====================
+实现方案.md
+测试报告.md
+设计文档.md
+软件杯主题.txt
+study.svg
+query
